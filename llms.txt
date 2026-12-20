@@ -1,0 +1,10 @@
+# Still Cold
+
+> When a power cut hits, this offline web app starts the clock on your freezer and tells you what to cook first. Static site, no server, no account.
+
+- [Demo](https://still-cold.vercel.app/app/#/demo): press SIMULATED cut, or pull the charger in Chrome
+- [Evidence](https://still-cold.vercel.app/evidence/): what was measured, misses included
+- [Evidence summary](https://still-cold.vercel.app/evidence/summary.json): every public number
+- [README](https://github.com/winsznx/still-cold/blob/main/README.md)
+- [Engine](https://github.com/winsznx/still-cold/tree/main/src/engine): the rules and their numbered test cases
+- [Full text](https://github.com/winsznx/still-cold/blob/main/llms-full.txt)
