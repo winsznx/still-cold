@@ -1,6 +1,27 @@
 {
   "name": "still-cold",
   "version": "1.0.0",
+  "description": "When the power cuts, Still Cold starts the clock and tells you what to cook first from the freezer. Free, offline, no account.",
+  "keywords": [
+    "power-cut",
+    "power-outage",
+    "freezer",
+    "food-waste",
+    "offline",
+    "pwa",
+    "battery-status-api"
+  ],
+  "author": "winsznx <68760559+winsznx@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winsznx/still-cold.git"
+  },
+  "bugs": "https://github.com/winsznx/still-cold/issues",
+  "homepage": "https://still-cold.vercel.app",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=24"
+  },
   "private": true,
   "type": "module",
   "license": "MIT",
