@@ -29,13 +29,14 @@ export async function startSensor(
   const power = await openPowerSignal()
   onState({ hasSignal: power !== null, charging: power?.charging() ?? null })
 
-  const heartbeat = session.isDemo ? null : await startHeartbeat(session, power, () => lock.state())
+  let heartbeat: Heartbeat | null = null
   const stopPower = power?.onChange((charging) => {
     onState({ charging })
     if (charging) session.lightBack()
     else session.lightGone('battery')
     void heartbeat?.beat()
   })
+  if (!session.isDemo) heartbeat = await startHeartbeat(session, power, () => lock.state())
 
   return () => {
     lock.stop()
@@ -44,11 +45,16 @@ export async function startSensor(
   }
 }
 
+interface Heartbeat {
+  beat(): Promise<void>
+  stop(): void
+}
+
 async function startHeartbeat(
   session: Session,
   power: PowerSignal | null,
   lockState: () => ScreenLockState,
-) {
+): Promise<Heartbeat> {
   let previous = await session.lastBeat()
 
   const beat = async () => {
