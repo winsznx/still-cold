@@ -1,0 +1,20 @@
+name: Something is wrong
+description: The clock, the list, the message or the log did something it should not
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and kind of device
+      placeholder: Chrome on a laptop

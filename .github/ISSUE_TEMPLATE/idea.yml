@@ -1,0 +1,9 @@
+name: An idea
+description: Something that would save more food
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change, and which food would it save?
+    validations:
+      required: true
