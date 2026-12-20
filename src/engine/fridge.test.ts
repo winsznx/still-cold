@@ -37,12 +37,12 @@ describe('fridge', () => {
     const w = withCut(fridge(), at(1), at(3))
     const exact = reading({ at: at(4), celsius: 4.0 })
     const above = reading({ at: at(4), celsius: 4.1 })
-    const after = (r: typeof exact) => {
+    const usedFollowing = (r: typeof exact) => {
       const next = clearFridge(withReading(w, r), r)
       return usedBy(only(next), next, at(5))
     }
-    expect(after(exact)).toBe(0)
-    expect(after(above)).toBe(2 * HOUR)
+    expect(usedFollowing(exact)).toBe(0)
+    expect(usedFollowing(above)).toBe(2 * HOUR)
   })
 
   it('F7: a cold reading during a cut moves no deadline', () => {
