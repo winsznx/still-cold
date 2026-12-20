@@ -75,7 +75,7 @@ describe('freezer', () => {
   it('Z6: Still hard with a 2 °C reading is treated as Soft', () => {
     const now = at(31)
     const { outcomes } = check(withCut(mixed(), at(0), at(30)), 'hard', now, freezerAt(now, 2))
-    expect(outcomes['Z-A']?.outcome).toBe('refreeze')
+    expect(outcomes['Z-A']?.outcome).toBe('refreeze-or-cook')
     expect(outcomes['Z-ICE']?.outcome).toBe('bin')
   })
 

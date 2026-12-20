@@ -3,7 +3,8 @@ import { COLD_CELSIUS, FROZEN_CELSIUS, isKeepClass, WARM_ALLOWANCE } from './lim
 import { openCutOf } from './timeline.ts'
 import type { FeelAnswer, Item, ItemClass, Reading, World } from './types.ts'
 
-export type Outcome = 'keep' | 'refreeze' | 'use-now' | 'bin' | 'past' | 'carried'
+export type Outcome =
+  'keep' | 'refreeze-or-cook' | 'refreeze' | 'use-now' | 'bin' | 'past' | 'carried'
 
 export interface ItemOutcome {
   itemId: string
@@ -102,7 +103,7 @@ export function freezerOutcomes(
     }
     const fixed = byClass[item.cls]
     if (fixed) return fixed
-    return feel === 'soft' ? plain('refreeze', RULES.soft) : thawedOutcome(item, cold, now)
+    return feel === 'soft' ? plain('refreeze-or-cook', RULES.soft) : thawedOutcome(item, cold, now)
   }
   return world.items
     .filter((item) => item.appliance === 'freezer' && item.settledAs === null)
