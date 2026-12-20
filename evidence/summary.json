@@ -1,0 +1,203 @@
+{
+  "detection": [
+    {
+      "id": "battery-laptop",
+      "signal": "Battery signal",
+      "where": "Chrome, laptop",
+      "planned": 20,
+      "result": null,
+      "notRun": "Not run yet."
+    },
+    {
+      "id": "battery-phone",
+      "signal": "Battery signal",
+      "where": "Chrome, Android phone",
+      "planned": 20,
+      "result": null,
+      "notRun": "Not run yet."
+    },
+    {
+      "id": "battery-edge",
+      "signal": "Battery signal",
+      "where": "Edge, laptop",
+      "planned": 10,
+      "result": null,
+      "notRun": "Not run. Edge was not installed on the test laptop."
+    },
+    {
+      "id": "poll",
+      "signal": "Heartbeat poll, tab in front",
+      "where": "Chrome",
+      "planned": 10,
+      "result": null,
+      "notRun": "Not run yet."
+    },
+    {
+      "id": "poll-hidden",
+      "signal": "Heartbeat poll, tab hidden over 5 min",
+      "where": "Chrome",
+      "planned": 5,
+      "result": null,
+      "notRun": "Not run yet."
+    },
+    {
+      "id": "gap",
+      "signal": "Heartbeat gap, page closed and reopened",
+      "where": "Chrome",
+      "planned": 5,
+      "result": null,
+      "notRun": "Not run yet."
+    },
+    {
+      "id": "button",
+      "signal": "Manual button, tester not warned",
+      "where": "Any browser",
+      "planned": 10,
+      "result": null,
+      "notRun": "Not run yet."
+    }
+  ],
+  "headline": null,
+  "realCuts": 0,
+  "kgSaved": null,
+  "nairaSaved": null,
+  "outsideRun": null,
+  "thaw": [
+    {
+      "id": "first",
+      "name": "First published test",
+      "source": "woodgears.ca, How long does a freezer stay frozen when the power goes out",
+      "link": "https://woodgears.ca/heating/freezer.html",
+      "roomCelsius": 19,
+      "startCelsius": -20,
+      "conditions": "Upright freezer, 380 litres, less than half full of food. Room about 19 °C, start about −20 °C.",
+      "fill": "half",
+      "points": [
+        {
+          "kind": "temperature",
+          "hours": 3.5,
+          "celsius": -14,
+          "basis": "measured",
+          "slow": {
+            "value": -16.564847933474127,
+            "off": 2.5648479334741268,
+            "miss": true
+          },
+          "fast": {
+            "value": -10.451394830528585,
+            "off": 3.548605169471415,
+            "miss": true
+          }
+        },
+        {
+          "kind": "temperature",
+          "hours": 7.5,
+          "celsius": -11.5,
+          "basis": "measured",
+          "slow": {
+            "value": -13.00787067282382,
+            "off": 1.5078706728238203,
+            "miss": false
+          },
+          "fast": {
+            "value": -2.3660604076730856,
+            "off": 9.133939592326914,
+            "miss": true
+          }
+        },
+        {
+          "kind": "time",
+          "hours": 18,
+          "celsius": -5,
+          "basis": "projected",
+          "slow": {
+            "value": 18.429557784008924,
+            "off": 0.023864321333829135,
+            "miss": false
+          },
+          "fast": {
+            "value": 6.0511184715120665,
+            "off": 0.663826751582663,
+            "miss": true
+          }
+        },
+        {
+          "kind": "time",
+          "hours": 26,
+          "celsius": 0,
+          "basis": "projected",
+          "slow": {
+            "value": 27.297424086264385,
+            "off": 0.04990092639478405,
+            "miss": false
+          },
+          "fast": {
+            "value": 8.96277322814643,
+            "off": 0.6552779527635988,
+            "miss": true
+          }
+        }
+      ],
+      "notes": "The last two figures are the author’s own projection. The stated start, the fitted rate and the two readings do not agree with each other to better than about 3 °C."
+    },
+    {
+      "id": "second-half",
+      "name": "Second published test, 100 lb of ice",
+      "source": "nooutage.com, Freezer Failure Test Report",
+      "link": "https://www.nooutage.com/freezer.htm",
+      "roomCelsius": 20,
+      "startCelsius": -18,
+      "conditions": "Commercial freezer from the early 1970s, jugs of frozen water. Basement at 20 °C (68 °F). Start assumed to be −18 °C.",
+      "fill": "half",
+      "points": [
+        {
+          "kind": "time",
+          "hours": 8,
+          "celsius": 0,
+          "basis": "measured",
+          "slow": {
+            "value": 24.36435192100709,
+            "off": 2.045543990125886,
+            "miss": true
+          },
+          "fast": {
+            "value": 7.999735082279123,
+            "off": 0.000033114715109583415,
+            "miss": false
+          }
+        }
+      ],
+      "notes": "The report gives no start temperature, so −18 °C is assumed. It calls this run partially filled, and it stands in for half-full."
+    },
+    {
+      "id": "second-full",
+      "name": "Second published test, 210 lb of ice",
+      "source": "nooutage.com, Freezer Failure Test Report",
+      "link": "https://www.nooutage.com/freezer.htm",
+      "roomCelsius": 20,
+      "startCelsius": -18,
+      "conditions": "The same freezer and basement, filled with 210 lb of ice. Start assumed to be −18 °C.",
+      "fill": "full",
+      "points": [
+        {
+          "kind": "time",
+          "hours": 20,
+          "celsius": 0,
+          "basis": "measured",
+          "slow": {
+            "value": 49.051749017338075,
+            "off": 1.4525874508669037,
+            "miss": true
+          },
+          "fast": {
+            "value": 19.989187430417868,
+            "off": 0.0005406284791066085,
+            "miss": false
+          }
+        }
+      ],
+      "notes": "The fast edge was set from this test, so it matches by construction."
+    }
+  ],
+  "thawWorstMissCelsius": 9.133939592326914
+}

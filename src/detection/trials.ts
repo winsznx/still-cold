@@ -1,4 +1,4 @@
-import type { DeviceClass } from '../src/detection/device.ts'
+import type { DeviceClass } from './device.ts'
 
 export type TrialSignal = 'battery' | 'poll' | 'poll-hidden' | 'gap' | 'button'
 

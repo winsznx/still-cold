@@ -2,8 +2,13 @@ import { openPowerSignal } from '../src/detection/battery.ts'
 import { browserName, deviceClass } from '../src/detection/device.ts'
 import { BEAT_EVERY_MS, type Beat, readBeat } from '../src/detection/heartbeat.ts'
 import { browserScreenLockHost, keepScreenOn } from '../src/detection/screenLock.ts'
+import {
+  MISS_AFTER_MS,
+  summariseTrials,
+  type Trial,
+  type TrialSignal,
+} from '../src/detection/trials.ts'
 import { openDatabase, readAll, readLast, write } from '../src/store/idb.ts'
-import { MISS_AFTER_MS, summariseTrials, type Trial, type TrialSignal } from './trials.ts'
 
 interface LogEvent {
   id: string

@@ -1,0 +1,46 @@
+{
+  "about": "The two published warm-up tests the thaw estimate is checked against. No freezer was measured for this build.",
+  "tests": [
+    {
+      "id": "first",
+      "name": "First published test",
+      "source": "woodgears.ca, How long does a freezer stay frozen when the power goes out",
+      "link": "https://woodgears.ca/heating/freezer.html",
+      "roomCelsius": 19,
+      "startCelsius": -20,
+      "conditions": "Upright freezer, 380 litres, less than half full of food. Room about 19 °C, start about −20 °C.",
+      "fill": "half",
+      "points": [
+        { "kind": "temperature", "hours": 3.5, "celsius": -14, "basis": "measured" },
+        { "kind": "temperature", "hours": 7.5, "celsius": -11.5, "basis": "measured" },
+        { "kind": "time", "hours": 18, "celsius": -5, "basis": "projected" },
+        { "kind": "time", "hours": 26, "celsius": 0, "basis": "projected" }
+      ],
+      "notes": "The last two figures are the author’s own projection. The stated start, the fitted rate and the two readings do not agree with each other to better than about 3 °C."
+    },
+    {
+      "id": "second-half",
+      "name": "Second published test, 100 lb of ice",
+      "source": "nooutage.com, Freezer Failure Test Report",
+      "link": "https://www.nooutage.com/freezer.htm",
+      "roomCelsius": 20,
+      "startCelsius": -18,
+      "conditions": "Commercial freezer from the early 1970s, jugs of frozen water. Basement at 20 °C (68 °F). Start assumed to be −18 °C.",
+      "fill": "half",
+      "points": [{ "kind": "time", "hours": 8, "celsius": 0, "basis": "measured" }],
+      "notes": "The report gives no start temperature, so −18 °C is assumed. It calls this run partially filled, and it stands in for half-full."
+    },
+    {
+      "id": "second-full",
+      "name": "Second published test, 210 lb of ice",
+      "source": "nooutage.com, Freezer Failure Test Report",
+      "link": "https://www.nooutage.com/freezer.htm",
+      "roomCelsius": 20,
+      "startCelsius": -18,
+      "conditions": "The same freezer and basement, filled with 210 lb of ice. Start assumed to be −18 °C.",
+      "fill": "full",
+      "points": [{ "kind": "time", "hours": 20, "celsius": 0, "basis": "measured" }],
+      "notes": "The fast edge was set from this test, so it matches by construction."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "about": "Timed charger pulls from the sensor test page. Built from the logs in evidence/raw by `pnpm evidence`.",
+  "trials": []
+}
