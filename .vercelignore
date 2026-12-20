@@ -1,0 +1,13 @@
+.git
+.github
+internal
+.env
+.env.*
+node_modules
+dist
+test-results
+playwright-report
+task_plan.md
+findings.md
+progress.md
+*.log
