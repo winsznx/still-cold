@@ -1,0 +1,21 @@
+{
+  "about": "Two failures of Nigeria's national grid, with times as published. They are not a household's log. The end is the time the published source gives for supply returning to parts of the country, and many homes waited longer.",
+  "failures": [
+    {
+      "start": "2026-12-16T13:05:00+01:00",
+      "end": "2026-12-16T16:41:00+01:00",
+      "startSource": "Grid operator statement, reported by The Sun, 16 December 2026: disturbance at 13:05.",
+      "startLink": "https://thesun.ng/nigerias-national-power-grid-collapses-throws-country-in-darkness/",
+      "endSource": "Energy News Network: by 16:41 the distribution companies were sharing 300 MW again, and six of eleven received none.",
+      "endLink": "https://energy-news-network.com/industry-news/nigeria-national-grid-collapse-december-2026/"
+    },
+    {
+      "start": "2026-12-17T13:26:00+01:00",
+      "end": "2026-12-17T17:02:00+01:00",
+      "startSource": "Grid operator statement, carried by allAfrica, 18 December 2026: second disturbance at 1:26pm.",
+      "startLink": "https://allafrica.com/stories/202612180139.html",
+      "endSource": "The operator's statement issued at 5:02pm said supply was back in parts of Abuja, Lagos, Benin, Onitsha and Lokoja.",
+      "endLink": "https://allafrica.com/stories/202612180139.html"
+    }
+  ]
+}
