@@ -18,6 +18,7 @@ test('a pulled charger starts the clock, survives a reload, and an air reading c
   await page.clock.install()
   await giveBattery(page)
   await setUp(page)
+  await expect(page.getByText('The clock starts by itself when it goes.')).toBeVisible()
   await page.evaluate(() => window.setCharging(false))
   await expect(page.getByTestId('headline')).toHaveText('6.5 kg still saveable.')
   for (let minute = 0; minute < 60; minute += 1) await page.clock.runFor(MINUTE)
@@ -62,6 +63,7 @@ test('without a battery signal, Light gone is a main button and can be back-date
 }) => {
   await takeBattery(page)
   await setUp(page)
+  await expect(page.getByText(/starts by itself/)).toHaveCount(0)
   await page.getByRole('button', { name: 'Light gone' }).click()
   await page.getByRole('button', { name: '15 minutes ago' }).click()
   await expect(page.getByText(/, 15 min ago\./)).toBeVisible()

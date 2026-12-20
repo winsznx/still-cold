@@ -2,16 +2,23 @@ import { useState } from 'preact/hooks'
 import { carriedSubline, cutSubline, nowHeadline, warmSubline } from '../decision/headline.ts'
 import { COLD_CELSIUS } from '../engine/index.ts'
 import { nextOffer } from '../message/message.ts'
+import type { SensorState } from '../session/sensor.ts'
 import { estimateLine } from '../thaw/line.ts'
 import { Clocks } from './Clocks.tsx'
 import { useView, type View } from './context.ts'
 import { LightGone } from './LightGone.tsx'
 import { Questions } from './Questions.tsx'
 
+function idleSubline({ hasSignal, charging }: SensorState): string {
+  if (hasSignal && charging) return 'The light is on. The clock starts by itself when it goes.'
+  if (hasSignal) return 'Plug this device in, and the clock starts by itself when the light goes.'
+  return 'The light is on.'
+}
+
 function sublineFor({ record, session, now }: View): string {
   const { openCut } = record
   if (!openCut) {
-    return carriedSubline(record) || 'The light is on. The clock starts by itself when it goes.'
+    return carriedSubline(record) || idleSubline(session.sensor)
   }
   const warm = session.saved.world.readings
     .filter((r) => r.at >= openCut.start && !r.lightOn && r.celsius > COLD_CELSIUS)
