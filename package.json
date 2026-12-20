@@ -47,8 +47,9 @@
     "typecheck": "tsc --noEmit",
     "lint": "biome check .",
     "test": "vitest run",
-    "test:e2e": "playwright test",
-    "evidence": "node scripts/build-evidence.ts",
+    "test:e2e": "playwright test --project=chromium",
+    "test:e2e:firefox": "playwright test --project=firefox",
+    "evidence": "node scripts/build-evidence.ts && node scripts/build-llms.ts",
     "captures": "node scripts/take-captures.ts"
   }
 }
