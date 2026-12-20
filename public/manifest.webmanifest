@@ -1,0 +1,11 @@
+{
+  "name": "Still Cold",
+  "short_name": "Still Cold",
+  "description": "When the light goes, Still Cold starts the clock and tells you what to cook first.",
+  "start_url": "./app/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#FAFAF7",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
