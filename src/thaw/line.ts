@@ -18,7 +18,8 @@ export function estimateLine(estimate: FreezerEstimate): string | null {
       return 'Freezer is softening (estimate). Check for ice crystals when the light is back.'
     case 'band': {
       const { low, high, measured } = estimate
-      const band = `between ${celsius(Math.round(low))} and ${celsius(Math.round(high))}`
+      const [cold, warm] = [celsius(Math.round(low)), celsius(Math.round(high))]
+      const band = cold === warm ? `about ${cold}` : `between ${cold} and ${warm}`
       if (!measured) return `Freezer ${band} (estimate)`
       const moved = high - measured.celsius >= BAND_WORTH_SHOWING_CELSIUS
       return moved ? `${measuredText(measured)}, now ${band} (estimate)` : measuredText(measured)
