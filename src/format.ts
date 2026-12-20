@@ -1,7 +1,7 @@
 import { HOUR, MINUTE } from './engine/limits.ts'
 
 export function kg(value: number): string {
-  return `${Number(value.toFixed(2))} kg`
+  return `${Number(value.toFixed(2))}\u00a0kg`
 }
 
 export function naira(value: number): string {

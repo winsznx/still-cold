@@ -74,7 +74,7 @@ describe('cook-first order', () => {
     const record = decide(w, at(16, 10))
     const headline = nowHeadline(record, false)
     const message = draftMessage(record, 'last-hour', { demo: false })
-    expect(headline.text).toBe('Cook 2 items now and you save 3 kg.')
+    expect(headline.text).toBe('Cook 2 items now and you save 3\u00a0kg.')
     expect(record.firstGroup.map((r) => r.name)).toEqual(['Fish', 'Minced meat'])
     expect(message).toBe(
       '50 minutes left for the fish and the minced meat. Please cook them before 5:00pm.',
