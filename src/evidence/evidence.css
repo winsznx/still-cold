@@ -170,6 +170,15 @@ td small {
   gap: 0 24px;
   border-bottom: 1px solid var(--line);
 }
+.files + .small {
+  margin-top: 16px;
+}
+@media (max-width: 599px) {
+  .files li {
+    display: block;
+    padding-bottom: 12px;
+  }
+}
 .files a {
   display: inline-flex;
   align-items: center;
